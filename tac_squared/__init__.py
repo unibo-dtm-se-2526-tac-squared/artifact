@@ -2,11 +2,11 @@ import logging
 
 
 logging.basicConfig(level=logging.DEBUG)
-logger = logging.getLogger("artifact")
+logger = logging.getLogger("tac_squared")
 
 
 # this is the initial module of your app
-# this is executed whenever some client-code is calling `import artifact` or `from artifact import ...`
+# this is executed whenever some client-code is calling `import tac_squared` or `from tac_squared import ...`
 # put your main classes here, eg:
 class MyClass:
     def my_method(self):
@@ -16,10 +16,10 @@ class MyClass:
 def main():
     # this is the main module of your app
     # it is only required if your project must be runnable
-    # this is the script to be executed whenever some users writes `python -m artifact` on the command line, eg.
+    # this is the script to be executed whenever some users writes `python -m tac_squared` on the command line, eg.
     x = MyClass().my_method()
     print(x)
 
 
 # let this be the last line of this file
-logger.info("artifact loaded")
+logger.info("tac_squared loaded")

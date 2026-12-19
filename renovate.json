@@ -4,6 +4,9 @@
     ":rebaseStalePrs",
     ":semanticCommits"
   ],
+  "baseBranches": [
+  "master"
+  ],
   "assignees": [
     "kokosbae"
   ],
